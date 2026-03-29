@@ -1,0 +1,13 @@
+GDPR
+
+Personal data means any information relating to an identified or identifiable natural person.
+
+Processing of personal data should be lawful, fair and transparent.
+
+Consent should be clear and informed.
+
+Data subjects have rights such as access, rectification and erasure.
+
+Only necessary data should be collected and retained only as long as needed.
+
+Appropriate security of personal data must be ensured.
